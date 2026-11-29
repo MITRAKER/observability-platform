@@ -18,6 +18,11 @@ updates:
   - package-ecosystem: docker-compose
     directory: "/"
     schedule: { interval: weekly }
+    ignore:
+      # Tempo 3 replaces the single-binary config this demo uses. Stay on 2.x
+      # until tempo/tempo.yaml is migrated on purpose.
+      - dependency-name: grafana/tempo
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: "/"
