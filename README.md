@@ -16,6 +16,9 @@ scenarios, and a CI/CD pipeline held to the NASA/JPL "Power of Ten" coding rules
 
 ![Shop overview dashboard](docs/dashboard.png)
 
+[Watch the 27-second screen recording](docs/demo.mp4) to follow a synthetic
+checkout failure from the Grafana dashboard to its Tempo trace and Loki error log.
+
 ## Highlights
 
 - **Three signals, one click apart:** metric exemplar → trace → logs → back to the trace.
