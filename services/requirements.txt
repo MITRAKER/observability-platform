@@ -1,6 +1,6 @@
 fastapi==0.165.0
 uvicorn[standard]==0.54.0
-httpx==0.28.1
+httpx==0.29.0
 
 # OpenTelemetry: the API/SDK, the OTLP exporter, and auto-instrumentation
 # packages that patch FastAPI, httpx and Python logging for us.
