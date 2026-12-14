@@ -43,8 +43,11 @@ exporters:
     endpoint: 0.0.0.0:8889
     # Copy resource attributes (service.name, deployment.environment...)
     # onto every metric as labels, so we can filter by service in queries.
-    resource_to_telemetry_conversion:
-      enabled: true
+    # Collector 0.166 replaced resource_to_telemetry_conversion with this:
+    # included: ["*"] is the same as the old `enabled: true`.
+    resource_constant_labels:
+      included:
+        - "*"
     # OpenMetrics format carries exemplars: a trace id attached to a metric
     # sample, so Grafana can jump from a latency spike to an example trace.
     enable_open_metrics: true
